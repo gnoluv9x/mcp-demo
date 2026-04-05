@@ -1,0 +1,8 @@
+{
+  "name": "mcp-learning-project",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ]
+}
